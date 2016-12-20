@@ -1,0 +1,3 @@
+Symfony te permite administrar tu proyecto de forma organizada y fácil de modificar, es facil de instalar...
+Si tienes Composer instalado digita esto
+`symfony create project`
